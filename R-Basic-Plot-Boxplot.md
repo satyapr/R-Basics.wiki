@@ -1,3 +1,4 @@
+```
 data<-read.csv("train.csv")
 
 str(data)
