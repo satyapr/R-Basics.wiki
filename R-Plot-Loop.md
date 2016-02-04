@@ -1,6 +1,5 @@
-Welcome to the R-Basics wiki!
-
-`data<-read.csv("train.csv")
+```
+data<-read.csv("train.csv")
 
 str(data)
 summary(data)
